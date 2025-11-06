@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thư viện ảnh Việt Nam</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body onload="pageLoaded()">
+
+  <h1>Thư viện ảnh Việt Nam</h1>
+  <p>Di chuột hoặc dùng bàn phím để xem hình ảnh nổi bật của Việt Nam.</p>
+
+  <div id="image">
+    Di chuột qua hoặc chọn một hình ảnh bên dưới để hiển thị ở đây.
+  </div>
+
+  <div class="gallery">
+    <img class="preview" src="hanoi.jpg" alt="TP. Hà Nội - Thủ Đô của Việt Nam" 
+         onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+
+    <img class="preview" src="halong.jpg" alt="Vịnh Hạ Long - Kỳ quan thiên nhiên thế giới" 
+         onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+
+    <img class="preview" src="hoian.jpg" alt="Phố cổ Hội An - Lung linh đèn lồng" 
+         onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+
+    <img class="preview" src="tphcm.jpg" alt="TP. Hồ Chí Minh - Thành phố năng động" 
+         onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+
+    <img class="preview" src="sapa.jpg" alt="Ruộng bậc thang Sa Pa - Vẻ đẹp vùng cao" 
+         onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+
+    <img class="preview" src="danang.jpg" alt="Cầu Rồng Đà Nẵng - Biểu tượng hiện đại" 
+         onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
